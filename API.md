@@ -34,3 +34,25 @@
 /api/v1/execution
 
 Same arguments of planning
+
+## Sub prefectures
+
+/api/v1/subprefs
+
+ * districts: Boolean
+
+## Districts
+
+/api/v1/districts
+
+ * subprefs: Boolean
+
+## Functions 
+
+/api/v1/functions
+
+ * subfunctions: Boolean
+
+## Subfunctions
+
+ * Functions: Boolean
