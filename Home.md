@@ -20,6 +20,7 @@ Linux
 ```sudo pip install virtualenvwrapper```
 
 ProTip: if you are using Oh-My-ZSH use virtualenvwrapper plugin 
+ProTip2: if you are using bash, install your system package (e. g. Ubuntu: apt-get install virtualenvwrapper)
 
 ### Config App
 
