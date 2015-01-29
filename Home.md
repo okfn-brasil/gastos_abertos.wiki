@@ -32,3 +32,9 @@ ProTip: if you are using Oh-My-ZSH use virtualenvwrapper plugin
 * ```easy_install numpy```
 
 * ```python setup.py install```
+
+* ```python manage.py initdb```
+
+* ```python manage.py run````
+
+* ```Acesse: http://localhost:5000/receita/2008```
