@@ -23,9 +23,12 @@ ProTip: if you are using Oh-My-ZSH use virtualenvwrapper plugin
 
 ### Config App
 
-```cd gastosabertos```
+* ```git clone git@github.com:okfn-brasil/gastos_abertos.git```
 
-```mkvirtualenv ga```
+* ```cd gasto_ sabertos```
 
-```easy_install numpy```
+* ```mkvirtualenv ga```
 
+* ```easy_install numpy```
+
+* ```python setup.py install```
