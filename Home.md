@@ -25,7 +25,7 @@ ProTip: if you are using Oh-My-ZSH use virtualenvwrapper plugin
 
 * ```git clone git@github.com:okfn-brasil/gastos_abertos.git```
 
-* ```cd gasto_ sabertos```
+* ```cd gastos_abertos```
 
 * ```mkvirtualenv ga```
 
