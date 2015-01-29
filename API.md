@@ -55,4 +55,6 @@ Same arguments of planning
 
 ## Subfunctions
 
+/api/v1/subfunctions
+
  * Functions: Boolean
