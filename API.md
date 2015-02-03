@@ -2,17 +2,33 @@
 
 ## Revenue
 
-/api/v1/revenue/
+### List revenues 
 
- * years: []
- * page: Int
- * per_page_num: Int
+/api/v1/receita/list
+ * **years: [year_min (Int), year_max (Int)]**
+
+   If passed just one year, return data just for this year. 
+
+ * **page: (Int)**
+ * **per_page_num: (Int)**
+
+*ARGUMENTS NOT IMPLEMENTED YET*:
+
  * codes: []
  * value_min: Float 
  * value_max: Float
  * desc: String
- * levels: Int
- * roots: []
+
+### Revenues grouped by level
+
+ * **level: (Int)**
+  
+  The level must be a number between 0 and 5.
+
+ * **years: [year_min (Int), year_max (Int)]**
+
+   If passed just one year, return data just for this year. 
+
 
 ## Planning
 
