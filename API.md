@@ -29,7 +29,15 @@
 
  * **years: [year_min (Int), year_max (Int)]**
 
-   If passed just one year, return data just for this year. 
+   If passed just one year, return data just for this year.
+
+### Revenues codes descriptions
+
+/api/v1/receita/code
+
+ * **code: revenue code (String)**
+
+  Code to get revenue description.
 
 ### Revenues Time Series information
 
