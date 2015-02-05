@@ -21,6 +21,8 @@
 
 ### Revenues grouped by level
 
+/api/v1/receita/grouped
+
  * **level: (Int)**
   
   The level must be a number between 0 and 5.
@@ -29,6 +31,13 @@
 
    If passed just one year, return data just for this year. 
 
+### Revenues Time Series information
+
+/api/v1/receita/series
+
+ * **code: [(Int)]**
+
+  List of codes to get revenue time series information.
 
 ## Planning
 
