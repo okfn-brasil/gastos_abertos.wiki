@@ -35,7 +35,7 @@
 
 /api/v1/receita/series
 
- * **code: [(Int)]**
+ * **code: [revenue code (String)]**
 
   List of codes to get revenue time series information.
 
