@@ -19,7 +19,15 @@ Linux
 
 ```sudo pip install virtualenvwrapper```
 
+* Add this to .bashrc or .zshrc
+
+```
+export WORKON_HOME=$HOME/.virtualenvs
+source /usr/local/bin/virtualenvwrapper.sh
+```
+
 ProTip: if you are using Oh-My-ZSH use virtualenvwrapper plugin 
+
 ProTip2: if you are using bash, install your system package (e. g. Ubuntu: apt-get install virtualenvwrapper)
 
 ### Config App
