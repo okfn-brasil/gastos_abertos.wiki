@@ -35,7 +35,7 @@
 
 /api/v1/receita/code
 
- * **code: revenue code (String)**
+ * **code: [revenue code (String)]**
 
   Code to get revenue description.
 
