@@ -19,6 +19,16 @@
  * value_max: Float
  * desc: String
 
+### Revenues totalization by level
+
+/api/v1/receita/total
+
+ * **code: (String: 1.1.1)**
+ * **years: (Int)**
+ * **drilldown: (Boolean: true or false, default is false)**
+
+?code=1.1.1&years=2013
+
 ### Revenues grouped by level
 
 /api/v1/receita/grouped
